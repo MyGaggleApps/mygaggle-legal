@@ -1,6 +1,6 @@
 # My Gaggle — Privacy Policy
 
-_Last updated: December 9, 2026_
+_Last updated: December 11, 2026_
 
 My Gaggle helps you keep track of your pets' care. It is built so that your information stays yours.
 
@@ -31,13 +31,13 @@ When you first open My Gaggle we ask whether you'd like to share anonymous count
 - How your screen is set: Light or Dark, default or larger text, the color you picked for the app, and accessibility options like VoiceOver (on or off only)
 - When you use the app, in ranges: part of the day (never the exact time), how many days a week, how long ago you started, how soon you first tried something, and how soon you answer a reminder
 - How the app is running: save, sync, photo and sharing problems by type (never the error text), and how long it took to open, in ranges
-- iPhone, iPad or Duo, iOS and watchOS version, your app version (like 1.2) and how long you've been on it, in ranges
+- iPhone, iPad or Duo and its model (like iPhone 16 Pro), iOS and watchOS version, your app version (like 1.2) and how long you've been on it, in ranges
 - The country and time zone area set on your device, like US and Eastern Time, never your city or where you are
 - Crash counts
 - A pseudonymous random ID made on your device, so one week's summary can be matched to the next and each day is counted once. It is not your name or anything about you, is replaced every 90 days and is never linked to you
 
 **Also sent, apart from the weekly summary**
-- Once a day, the first time you open the app: "opened the app today", with your app version, your plan, iPhone, iPad or Duo, and how long ago you started, in ranges. It also carries the country and time zone set on your device
+- Once a day, the first time you open the app: "opened the app today", with your app version, your plan, iPhone, iPad or Duo and its model, and how long ago you started, in ranges. It also carries the country and time zone set on your device
 - Once ever, when you first say yes: "new here", with your app version
 - When you start, finish or cancel a plan purchase: which step, which plan and which locked feature led there (never the price, never who you are)
 - When the Household screen opens, at most once a day for each locked feature: which one
@@ -45,7 +45,7 @@ When you first open My Gaggle we ask whether you'd like to share anonymous count
 
 How it works: sharing is opt-in. Taps are counted on your device, and at most once every 7 days the app sends one summary of those counts, then resets them. Apart from the summary, the five small notes above go when they happen (the daily ones at most once a day), each with the same random ID and only the fixed words listed; they let us count how many people use the app each day and how many are new. TelemetryDeck sees the day and time each one arrives, so it can tell when a random ID was active, but not who you are. Like any request over the internet, each one also travels with your IP address. TelemetryDeck says its servers do not store it. The "how soon you first tried something" ranges stay on your device between summaries and are deleted when you turn sharing off. The day you installed the app never leaves your device. Numbers of pets are sent only as ranges ("1", "2-3", "4-9", "10-24", "25+"), people in the Gaggle as ("1", "2-3", "4+"), and each kind of helper (adult, helper, sitter, viewer) as ("0", "1", "2+"). Only cats, dogs and horses are named; every other kind of animal is sent as "other". Space is sent only as ranges in megabytes ("<10", "10-50", "50-100", "100-200", "200-400", "400-800", "800+", or "unknown" if measuring runs out of time), and the copies kept apart as ("0", "1-5", "6-20", "21+"), never a file's name or what is in it. The summary is tied to a random ID created on your device; it is not linked to you, your Apple Account or your device, is replaced every 90 days, and is replaced again if you turn sharing off and back on.
 
-The summary and the small notes are processed by [TelemetryDeck](https://telemetrydeck.com), a privacy-focused analytics service, which further hashes the random ID. No other service receives it. TelemetryDeck's code would add some fields of its own to each one (like language, region, time zone, device model and screen size); the app sends those fields blank and turns off its own session tracking. The app reads the country and time zone from your device's Region and Time Zone settings, never from Location Services.
+The summary and the small notes are processed by [TelemetryDeck](https://telemetrydeck.com), a privacy-focused analytics service, which further hashes the random ID. No other service receives it. TelemetryDeck's code would add some fields of its own to each one (like language, region, time zone, device model and screen size); the app sends those fields blank and turns off its own session tracking. The app sends the model itself instead, as a plain name like iPhone 16 Pro (or Apple's model code for a model newer than the app), never the name you gave your device. The app reads the country and time zone from your device's Region and Time Zone settings, never from Location Services.
 
 - **See what's shared:** Settings → Privacy → See what's shared shows the exact text of the next summary and of today's "opened the app" note.
 - **Opt out:** turn off "Share anonymous usage data" in Settings → Privacy. Counting stops and nothing more is sent. If you turn it back on later, the app starts a new random ID. Counts already sent stay under the old one, which can't be linked to the new one.

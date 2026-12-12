@@ -1,6 +1,6 @@
 # My Gaggle — Terms of Use
 
-_Last updated: December 7, 2026_
+_Last updated: December 12, 2026_
 
 These terms apply to the My Gaggle app ("My Gaggle", "the app"), provided by My Gaggle Team ("we", "us"). By using the app you agree to them. Apple's Standard EULA (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies; if anything here conflicts with it, these terms apply to the extent the law allows.
 
@@ -18,7 +18,7 @@ The "Vet emergency" and "Call" buttons are a convenience. When you tap one, My G
 - **Keep your vet's and an emergency vet's numbers somewhere other than My Gaggle as well.** In a life-threatening emergency, go to the nearest emergency veterinary hospital.
 
 ## 3. Reminders and notifications
-Reminders, medication dose alerts and appointment alerts are delivered by your device's notification system. They may arrive late, arrive more than once, or not arrive at all, for example if notifications are turned off, the device is off or in Focus mode, the date or time zone changes, or the app is deleted. **You're responsible for your pets' care and medication schedules; don't rely on My Gaggle as your only reminder.**
+Reminders, medication dose alerts and appointment alerts are delivered by your device's notification system. They may arrive late, arrive more than once, or not arrive at all, for example if notifications are turned off, the device is off or in Focus mode, the date or time zone changes, or the app is deleted. My Gaggle sets up reminders a few days ahead each time you open it, so if you don't open the app for several days, some reminders may stop until you do. **You're responsible for your pets' care and medication schedules; don't rely on My Gaggle as your only reminder.**
 
 Location reminders depend on your device's location services and may arrive late, more than once or not at all, for example if Location Services or Precise Location is off, you allowed location only once, your device has restarted and not been unlocked, or you are near the edge of a place. They are not a safety, security or tracking tool, and My Gaggle never tells anyone else where you are. Don't rely on them as your only reminder.
 

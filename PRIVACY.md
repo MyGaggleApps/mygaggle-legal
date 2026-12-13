@@ -1,16 +1,16 @@
 # My Gaggle — Privacy Policy
 
-_Last updated: December 12, 2026_
+_Last updated: December 13, 2026_
 
 My Gaggle helps you keep track of your pets' care. It is built so that your information stays yours.
 
 ## What we collect
-**Nothing personal is collected by the app.** My Gaggle does not collect, transmit, or sell any personal data or pet data to us or to anyone else, except to the people you choose to share with, through Apple. There is no advertising or tracking code. The only thing My Gaggle sends us by itself is the optional, anonymous usage data described below, and only if you turn it on. If you write to us yourself, see "If you email us".
+**Nothing personal is collected by the app.** My Gaggle does not collect, transmit, or sell any personal data or pet data to us or to anyone else, except to the people you choose to share with, through Apple. There is no advertising or tracking code. My Gaggle sends us nothing by itself except the optional usage counts described below, and only if you turn them on. If you write to us yourself, see "If you email us".
 
-## Anonymous usage data (optional)
-When you first open My Gaggle we ask whether you'd like to share anonymous counts of how the app is used. **It's off unless you turn it on.**
+## Usage counts (optional)
+When you first open My Gaggle we ask whether you'd like to share usage counts, a summary of how the app is used, listed in full below. **It's off unless you turn it on.**
 
-**What the anonymous usage data never includes**
+**What the usage counts never include**
 - Your name, email, phone, address or Apple Account
 - Your location or city. We only see your country and time zone name, from your device's Region and Time Zone settings.
 - Pet names, photos, notes, symptoms or documents
@@ -48,7 +48,7 @@ How it works: sharing is opt-in. Taps are counted on your device, and at most on
 The summary and the small notes are processed by [TelemetryDeck](https://telemetrydeck.com), a privacy-focused analytics service, which further hashes the random ID. No other service receives it. TelemetryDeck's code would add some fields of its own to each one (like language, region, time zone, device model and screen size); the app sends those fields blank and turns off its own session tracking. The app sends the model itself instead, as a plain name like iPhone 16 Pro (or Apple's model code for a model newer than the app), never the name you gave your device. The app reads the country and time zone from your device's Region and Time Zone settings, never from Location Services.
 
 - **See what's shared:** Settings → Privacy → See what's shared shows the exact text of the next summary and of today's "opened the app" note.
-- **Opt out:** turn off "Share anonymous usage data" in Settings → Privacy. Counting stops and nothing more is sent. If you turn it back on later, the app starts a new random ID. Counts already sent stay under the old one, which can't be linked to the new one.
+- **Opt out:** turn off "Share usage counts" in Settings → Privacy. Counting stops and nothing more is sent. If you turn it back on later, the app starts a new random ID. Counts already sent stay under the old one, which can't be linked to the new one.
 - **Erase:** tap "Erase all my data" in Settings → Privacy. This device forgets its random ID and starts fresh with a new one, and every pet, log, photo and reminder and any record of a litter box move is deleted from your device (and from your iCloud, if you use iCloud storage). Any note that a paid plan ended is deleted from your iCloud too; your device keeps only a few dates and yes or no answers about the plan (see "Deleting your data"). If you joined someone else's Gaggle, you leave it first, and its owner keeps what's in it. If you share your Gaggle, it stops sharing, the people you invited lose access, and what's kept with the Gaggle in your iCloud, its plan details included, is deleted. Counts you already shared can't be deleted: TelemetryDeck can't delete one person's counts, and they aren't tied to your name, your Apple Account or your device. A few small things stay in your iCloud so the free month, the free PDFs and each free move back from Remembered aren't given out twice: the date your first free month began; a yes for each kind of PDF whose free one was used (care sheet, 30 day summary, visit history, vaccine passport, claim packet, weekly report and monthly report); and, for each pet moved back from Remembered, a yes that its one move back was used. They hold no names or pet details, and nothing about them is sent to us.
 
 ## Where your data lives
@@ -93,7 +93,7 @@ If you allow it, My Gaggle can:
 These permissions are optional, are used only for the feature you're using, and nothing is sent to us.
 
 ## Notifications
-Reminders and alerts are worked out and shown on your device. The app never sends their text, your pets' names or their times to us. If you share anonymous usage data, its counts may include whether notifications are on, roughly how many are waiting and how soon you answer a reminder. Lock screen previews follow your iOS setting.
+Reminders and alerts are worked out and shown on your device. The app never sends their text, your pets' names or their times to us. If you share usage counts, they may include whether notifications are on, roughly how many are waiting and how soon you answer a reminder. Lock screen previews follow your iOS setting.
 
 ## Location reminders
 Location reminders are off until you set one up. When you add your first place, My Gaggle asks to use your location, only so your device can remind you when you arrive at or leave a place you saved, like home.
@@ -117,10 +117,10 @@ My Gaggle is not directed at children under 13 and does not knowingly collect in
 To delete one pet, delete it in the app. To delete everything, tap "Erase all my data" in Settings → Privacy. Deleting the app removes the data on your device, and you can delete your pets and records from iCloud in Settings › [your name] › iCloud › Manage Account Storage. Erase and deleting the app both leave a few small things in your iCloud so free items aren't given out twice: the date your first free month began; a yes for each kind of PDF whose free one was used (care sheet, 30 day summary, visit history, vaccine passport, claim packet, weekly report and monthly report); and, for each pet moved back from Remembered, a yes that its one move back was used. They hold no names or pet details, and nothing about them is sent to us. If a paid plan has ended, My Gaggle also keeps a small note about it in your iCloud, so your own devices agree. It holds the day the plan ended and when the note last changed, your name, which pets stay active, who can still log, whether the plan was Farm, whether it came through Family Sharing, and a few yes or no answers about what you've already seen or chosen. Nothing in it is sent to us. "Erase all my data" deletes the note from your iCloud, and it comes back only if a plan ends for you again later. Your device keeps only that you had a plan, the day it ended, whether it was Farm or came through Family Sharing, which screens you've seen, when the note last changed and when you erased, so the days after a plan ends aren't started over; none of it is sent to us. Your other devices keep their own copy until you erase there too. Deleting the app doesn't delete the note, so tap Erase first if you want it gone.
 
 ## If you email us
-Send feedback and Report a bug prepare a message to MyGaggleApp@gmail.com. Nothing is sent until you tap send. The message carries your own email address and whatever you type, plus My Gaggle's version, your iOS version and your device model, and a short crash summary if you choose to include one. It is separate from the anonymous usage data above.
+Send feedback and Report a bug prepare a message to MyGaggleApp@gmail.com. Nothing is sent until you tap send. The message carries your own email address and whatever you type, plus My Gaggle's version, your iOS version and your device model, and a short crash summary if you choose to include one. It is separate from the usage counts above.
 
 ## Contact
 Questions: MyGaggleApp@gmail.com
 
 ---
-**App Store privacy label:** Data Not Linked to You: Identifiers (Device ID), Usage Data, Purchases, Diagnostics, Location (Coarse Location: the country and time zone set on your device) (only when anonymous sharing is turned on). Not used for tracking.
+**App Store privacy label:** Data Not Linked to You: Identifiers (Device ID), Usage Data, Purchases, Diagnostics, Location (Coarse Location: the country and time zone set on your device) (only when usage counts are turned on). Not used for tracking.

@@ -25,6 +25,8 @@ When you first open My Gaggle we ask whether you'd like to share usage counts, a
 - Which report ranges (Week, Month, 6 months, Year) and Household cards were shown or tapped (counts only)
 - Where you log care from: iPhone, iPad, Apple Watch, a widget or Siri, and how often you tap Undo (counts only)
 - Taps on Household features, and whether a plan purchase was started, finished or cancelled (never the price, never who you are)
+- How far the welcome tour gets, the first time or when replayed: which pages were reached and which page it was finished or skipped on (counts only)
+- How often the tip jar is opened and how often a tip goes through (counts only, never the amount, never who you are)
 - Roughly who and what is in your Gaggle, like "2-3 pets, a cat and a dog" or "1 adult and 1 sitter", which plan you're on, and whether you share your Gaggle with others
 - Whether you joined or left someone's Gaggle, and how long your role took to arrive, in ranges
 - What's set up, yes or no only: features like a feeding schedule, medications, reminders, a widget, the Apple Watch app, notifications (and roughly how many are waiting), your icon and reminder settings, and whether you store your data in iCloud or on this device
